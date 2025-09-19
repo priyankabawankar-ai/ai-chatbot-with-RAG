@@ -1,0 +1,7 @@
+langchain==0.2.0
+openai==1.2.3
+tiktoken
+faiss-cpu
+streamlit
+pypdf
+python-dotenv
